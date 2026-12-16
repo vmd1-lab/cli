@@ -2,7 +2,7 @@ module github.com/vmd1-lab/cli
 
 go 1.26.9
 
-require github.com/vmd1-lab/edge-node-image v0.3.1
+require github.com/vmd1-lab/talaria v0.3.2-0.20261216131333-8c476f2eb872
 
 require (
 	golang.org/x/net v0.60.0 // indirect
