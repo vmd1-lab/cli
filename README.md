@@ -16,9 +16,9 @@ vmd1 node list | status <node> | check <node> | update <node> --yes | rollout --
 vmd1 version | help [command]
 ```
 
-`node` is the same client as the `nodectl` binary in the edge-node image (`github.com/vmd1/edge-node-image/nodectl`, pinned in `go.mod`); it needs
+`node` is the same client as the `nodectl` binary in the edge-node image (`github.com/vmd1-lab/edge-node-image/nodectl`, pinned in `go.mod`); it needs
 `kubectl` for the node lookup, drain and wait, and a Tailscale grant for `vmd1.dev/cap/noded`. Its global flags (`--addr`, `--port`, `--yes`,
-`--no-kube`) work before or after the verb: `vmd1 node update zeus-01 --yes`. Bump the client with `go get github.com/vmd1/edge-node-image@<commit>`.
+`--no-kube`) work before or after the verb: `vmd1 node update zeus-01 --yes`. Bump the client with `go get github.com/vmd1-lab/edge-node-image@<commit>`.
 
 `path` talks to the agent's loopback status API (`http://127.0.0.1:9099`, override with `--url` or `VMD1_AGENT_URL`). `down` / `up` run
 `docker compose` on `compose.yml` in `/opt/tunnel-agent` (`--dir` or `VMD1_AGENT_DIR`), so they need root or the docker group.
