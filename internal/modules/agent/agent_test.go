@@ -11,7 +11,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/vmd1/cli/internal/cli"
+	"github.com/vmd1-lab/cli/internal/cli"
 )
 
 const statusJSON = `{

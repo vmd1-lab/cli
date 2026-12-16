@@ -1,5 +1,5 @@
 // Package node is `vmd1 node`: the edge-node image client (what used to be the standalone `nodectl`). The implementation lives in
-// github.com/vmd1/edge-node-image/nodectl, shared with the nodectl binary shipped in the image; this module only maps `vmd1 node <verb>`
+// github.com/vmd1-lab/edge-node-image/nodectl, shared with the nodectl binary shipped in the image; this module only maps `vmd1 node <verb>`
 // onto it and moves nodectl's global flags (--addr, --yes, --no-kube, --port), which it only reads before the verb, to the front.
 package node
 
@@ -7,8 +7,8 @@ import (
 	"context"
 	"strings"
 
-	"github.com/vmd1/cli/internal/cli"
-	"github.com/vmd1/edge-node-image/nodectl"
+	"github.com/vmd1-lab/cli/internal/cli"
+	"github.com/vmd1-lab/edge-node-image/nodectl"
 )
 
 // Runner runs the nodectl client: prog is the name used in its messages. Tests replace it.

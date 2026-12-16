@@ -13,7 +13,7 @@ import (
 	"sort"
 	"strings"
 
-	"github.com/vmd1/cli/internal/cli"
+	"github.com/vmd1-lab/cli/internal/cli"
 )
 
 // The exit node and the subnet routes are Tailscale settings of the agent's tailscale / tailscale-wss pathways. The agent keeps

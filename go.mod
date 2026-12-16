@@ -1,8 +1,8 @@
-module github.com/vmd1/cli
+module github.com/vmd1-lab/cli
 
 go 1.26.9
 
-require github.com/vmd1/edge-node-image v0.3.0-rc1.0.20261110194517-d468b62389e6
+require github.com/vmd1-lab/edge-node-image v0.3.0-rc1.0.20261110194517-d468b62389e6
 
 require (
 	golang.org/x/net v0.60.0 // indirect
