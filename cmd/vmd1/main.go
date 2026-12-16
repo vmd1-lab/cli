@@ -18,7 +18,7 @@ var version = "dev"
 func main() {
 	root := &cli.Root{Name: "vmd1", Version: version, Modules: []cli.Module{
 		agent.Module(nil, nil),
-		node.Module(nil), // nodectl (github.com/vmd1-lab/edge-node-image/nodectl)
+		node.Module(nil), // nodectl (github.com/vmd1-lab/talaria/nodectl)
 	}}
 	ctx, stop := signal.NotifyContext(context.Background(), os.Interrupt)
 	defer stop()
